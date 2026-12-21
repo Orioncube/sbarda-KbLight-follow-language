@@ -100,7 +100,7 @@ dotnet publish src -c Release -o publish    # publish\KbLight.exe, один фа
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — как программа устроена, [docs/ADR.md](docs/ADR.md) — принятые решения, [docs/CHANGELOG.md](docs/CHANGELOG.md) — версии;
 - `tools/kbtool.py` — прямое чтение и запись блока настроек клавиатуры (Python, только стандартная библиотека);
 - форк со своими релизами меняет константу репозитория в `src/UpdateCheck.cs`;
-- `CLAUDE.md` и `AGENTS.md` — правила для агентов.
+- `AGENTS.md` — правила для агентов.
 
 Доработки — через [OpenSpec](https://github.com/Fission-AI/OpenSpec): открыть Claude Code в папке проекта и начать с `/opsx:propose <что поменять>`, затем `/opsx:apply` и `/opsx:archive` (в Codex — `$openspec-propose` и далее).
 

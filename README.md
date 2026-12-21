@@ -103,7 +103,7 @@ The project documents are in Russian:
 - `tools/kbtool.py` — read and write the keyboard's settings block directly (Python, standard library only);
 - a fork that publishes its own releases changes the repository constant in `src/UpdateCheck.cs`.
 
-Behaviour changes go through [OpenSpec](https://github.com/Fission-AI/OpenSpec): `/opsx:propose` → `/opsx:apply` → `/opsx:archive`. `CLAUDE.md` and `AGENTS.md` are the rules for coding agents.
+Behaviour changes go through [OpenSpec](https://github.com/Fission-AI/OpenSpec): `/opsx:propose` → `/opsx:apply` → `/opsx:archive`. `AGENTS.md` holds the rules for coding agents.
 
 ## Disclaimer
 

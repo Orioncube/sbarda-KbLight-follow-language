@@ -105,7 +105,7 @@ dotnet publish src -c Release -o publish    # publish\KbLight.exe, a single file
 - `tools/kbtool.py`——直接读写键盘的设置块（Python，仅使用标准库）；
 - 发布自己版本的 fork 需要修改 `src/UpdateCheck.cs` 中的仓库常量。
 
-行为变更通过 [OpenSpec](https://github.com/Fission-AI/OpenSpec) 进行：`/opsx:propose` → `/opsx:apply` → `/opsx:archive`。`CLAUDE.md` 和 `AGENTS.md` 是给编码代理的规则。
+行为变更通过 [OpenSpec](https://github.com/Fission-AI/OpenSpec) 进行：`/opsx:propose` → `/opsx:apply` → `/opsx:archive`。`AGENTS.md` 是给编码代理的规则。
 
 ## 免责声明
 
